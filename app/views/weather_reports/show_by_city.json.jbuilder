@@ -1,0 +1,13 @@
+  json.id @weatherReport.id
+  json.location_id @weatherReport.location_id
+  json.weather_condition_id @weatherReport.weather_condition_id
+  json.temperature @weatherReport.temperature
+  json.wind_direction @weatherReport.wind_direction
+  json.wind_kph @weatherReport.wind_kph
+  json.humidity @weatherReport.humidity
+  json.feels_like_temperature @weatherReport.feels_like_temperature
+  json.uv_index @weatherReport.uv_index
+  json.gust_kph @weatherReport.gust_kph
+  json.last_updated_at @weatherReport.last_updated_at
+  json.created_at @weatherReport.created_at
+  json.updated_at @weatherReport.updated_at
